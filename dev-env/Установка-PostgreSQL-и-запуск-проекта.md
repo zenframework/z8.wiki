@@ -2,6 +2,8 @@
 Для дальнейшей работы с проектом Z8 нужно будет установить и настроить СУБД PostgreSQL. В первую очередь переходим по ссылке:https://www.postgresql.org/download/, выбираем нужную ОС. В моем случае рассмотрим установку для Windows. Для нашего проекта лучше всего использовать 10 версию.
 ![](https://sun1-86.userapi.com/mj2Gz1I1SCjtzkov5MpoIjr5jgRZAW9f6F2MaQ/cznMif3-2CE.jpg)
 ![](https://sun1-98.userapi.com/JuVaHEcd_iR_IfCqoI9CY9Ho4ZPSMirvqV6ooQ/57fD5Uz8AT0.jpg)
+
+
 В целом установка проста, самое главное запомнить порт(по умолчанию 5432) и запомнить пароль для дальнейшего входа в администрирования БД.
 ![](https://sun1-84.userapi.com/5iHF3N-_E_y8g2TynTJ_NTpOKmJj_73bgRUmlA/dxwI5zS1z5s.jpg)
 Для настройки и администрирования БД запускаем pgAdmin (открывается web-интерфейс в браузере):
