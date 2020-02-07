@@ -4,7 +4,7 @@
 ![](https://sun1-98.userapi.com/JuVaHEcd_iR_IfCqoI9CY9Ho4ZPSMirvqV6ooQ/57fD5Uz8AT0.jpg)
 
 
-В целом установка проста, самое главное запомнить порт(по умолчанию 5432) и запомнить пароль для дальнейшего входа в администрирования БД.
+В целом установка проста, самое главное запомнить порт (по умолчанию 5432) и запомнить пароль для дальнейшего входа в администрирования БД.
 ![](https://sun1-84.userapi.com/5iHF3N-_E_y8g2TynTJ_NTpOKmJj_73bgRUmlA/dxwI5zS1z5s.jpg)
 Для настройки и администрирования БД запускаем pgAdmin (открывается web-интерфейс в браузере):
 ![](https://sun1-99.userapi.com/I6Wmw4lGx1qtk6t1MsGEOPzG6VUFoT7NTrhllQ/ISOISMe6DsI.jpg)
