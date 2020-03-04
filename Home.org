@@ -1,29 +1,7 @@
 *** Установка среды разработки
 
-Установка Java
+*** [[https://github.com/zenframework/z8/wiki/%D0%A3%D1%80%D0%BE%D0%BA-1][Создание и настройка первой таблицы]]
 
-Установка Maven (Windows)
+*** [[https://github.com/zenframework/z8/wiki/Урок-2][Списки]]
 
-Установка Git (Windows)
-
-Установка SmartGit (Windows)
-
-Установка репозитория Z8
-
-Установка зависимостей
-
-Импорт проекта Z8 в Eclipse
-
-	Проверка версии JDK
-
-	Закрытие лишних проектов
-
-	Устранение ошибок в проекте Server
-
-	Импорт фильтров
-
-Импорт проекта z8-template
-
-	Добавление библиотек Birt и Z8 libs
-
-Установка PostgreSQL и запуск проекта
+*** [[https://github.com/zenframework/z8/wiki/%D0%A3%D1%80%D0%BE%D0%BA-3][Компоновка элементов]]
