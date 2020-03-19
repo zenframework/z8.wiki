@@ -3,6 +3,16 @@
 <a href="gradle-run-configurations/images/Run-config1.png">![Запуск через Gradle Tasks](gradle-run-configurations/images/Run-config1.png)</a>
 
 Запуск в Eclipse через Run Configurations позволяет персонализировать запуск.
-Для этого 
+Для этого в меню кнопки Run выбрать пункт _Run Configurations_, как показано на рисунке.
 
+<a href="gradle-run-configurations/images/Run-config2.png">![Запуск через Gradle Tasks](gradle-run-configurations/images/Run-config2.png)</a>
+
+В левой панели открывшегося окна нажать кнопку _New launch configuration_.
+
+<a href="gradle-run-configurations/images/Run-config3.png">![Запуск через Gradle Tasks](gradle-run-configurations/images/Run-config3.png)</a>
+
+В поле _Name _ввести имя; к примеру, _z8-template-webserver_.
+
+На вкладке _Main_ ввести в поле _Project_ имя _z8-template_ (или указать его через кнопку _Browse_).
+В поле _Main class_ ввести значение _org.zenframework.z8.server.engine.ServerMain_.
 
