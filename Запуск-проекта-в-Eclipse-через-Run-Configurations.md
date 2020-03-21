@@ -16,5 +16,14 @@
 На вкладке _Main_ ввести в поле _Project_ имя _z8-template_ (или указать его через кнопку _Browse_).
 В поле _Main class_ ввести значение _org.zenframework.z8.server.engine.ServerMain_.
 
-Во вкладке _Arguments_ в поле _Program arguments_ указать значение _-server webserver_
+<a href="gradle-run-configurations/images/Run-config4.png">![Запуск через Gradle Tasks](gradle-run-configurations/images/Run-config4.png)</a>
 
+Во вкладке _Arguments_ в поле _Program arguments_ указать значение _-server webserver_
+В поле _VM Arguments_ значения:
+_-Dorg.eclipse.jetty.server.Request.maxFormContentSize=1000000_
+_-Dorg.mortbay.http.HttpRequest.maxFormContentSize=1000000_
+_-Dz8.webserver.port=9080_
+
+Опцию _Working directory_ установить _Other_ и прописать путь _${workspace_loc:z8-template/target/web/WEB-INF}_
+
+<a href="gradle-run-configurations/images/Run-config5.png">![Запуск через Gradle Tasks](gradle-run-configurations/images/Run-config5.png)</a>
