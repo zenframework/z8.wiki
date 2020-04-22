@@ -14,11 +14,16 @@
 Установка проста, однако необходимо запомнить порт (по умолчанию 5432) и пароль для дальнейшего входа в администрирования БД.
 
 ![](https://sun1-84.userapi.com/5iHF3N-_E_y8g2TynTJ_NTpOKmJj_73bgRUmlA/dxwI5zS1z5s.jpg)
+
+
 Для настройки и администрирования БД запускаем pgAdmin (открывается web-интерфейс в браузере):
 ![](https://sun1-99.userapi.com/I6Wmw4lGx1qtk6t1MsGEOPzG6VUFoT7NTrhllQ/ISOISMe6DsI.jpg)
+
+
 Далее создаём пользователя в Login\GroupRole
 ![](https://sun1-98.userapi.com/0Pt41xPTNtItOjk-5O3kY-FLasXokaK80FoFvg/BqGKwYIxMss.jpg)
-Указываем такие данные:
+
+Указываем следующие данные:
 1.	Name-z8
 2.	Во вкладке Definition укажите свой пароль (в учебных целях рекомендовано z8).
 3.	В Privileges-> Can login?- поставьте Yes
