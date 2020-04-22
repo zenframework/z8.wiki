@@ -17,10 +17,12 @@
 
 
 Для настройки и администрирования БД запускаем pgAdmin (открывается web-интерфейс в браузере):
+
 ![](https://sun1-99.userapi.com/I6Wmw4lGx1qtk6t1MsGEOPzG6VUFoT7NTrhllQ/ISOISMe6DsI.jpg)
 
 
 Далее создаём пользователя в Login\GroupRole
+
 ![](https://sun1-98.userapi.com/0Pt41xPTNtItOjk-5O3kY-FLasXokaK80FoFvg/BqGKwYIxMss.jpg)
 
 Указываем следующие данные:
