@@ -31,10 +31,14 @@
 3.	В Privileges-> Can login?- поставьте Yes
 ![](https://sun1-19.userapi.com/uH5bsPYMw5qVqaWOhkKsPNMpm_zm94x0HZiJ2w/NNqKRfvUq1k.jpg)
 Также создаем БД в Databases
+
 ![](https://sun1-27.userapi.com/ECLCmA-Uod-P0Wa3gHD4nr3IvW4vV5QHYiPFRw/kK1NKzpgXTE.jpg)
+
 Имя указываем,например: z8-template, а owner:z8(ваш раннее созданный пользователь).
 ![](https://sun1-30.userapi.com/NPE5aoFOIvyqwPn59dA0ptEg6lFLUVWY-Ix1GA/cxFlrFKiDrY.jpg)
+
 Работа в pgAdmin 4 на этом завершается. 
+
 ![](https://sun1-22.userapi.com/wnUoM5ShU0ysXhHBmYW8bYSkudfqhiYS8ebejg/txTC0nj0tHI.jpg)
 Далее переходим в Eclipse и в проекте находим файл z8-template-> project.xml.Вносим в подчеркнутые поля следующие данные:
 1.	application.database.user- ранее созданного пользователя в БД
