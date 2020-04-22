@@ -30,6 +30,7 @@
 2.	Во вкладке Definition укажите свой пароль (в учебных целях рекомендовано z8).
 3.	В Privileges-> Can login?- поставьте Yes
 ![](https://sun1-19.userapi.com/uH5bsPYMw5qVqaWOhkKsPNMpm_zm94x0HZiJ2w/NNqKRfvUq1k.jpg)
+
 Также создаем БД в Databases
 
 ![](https://sun1-27.userapi.com/ECLCmA-Uod-P0Wa3gHD4nr3IvW4vV5QHYiPFRw/kK1NKzpgXTE.jpg)
