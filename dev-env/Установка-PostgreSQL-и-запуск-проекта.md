@@ -48,6 +48,7 @@
  ![](https://sun1-22.userapi.com/wnUoM5ShU0ysXhHBmYW8bYSkudfqhiYS8ebejg/txTC0nj0tHI.jpg)
 После этого запустить build.xml, как указано на скриншоте:
 ![](https://sun1-90.userapi.com/n7OsWbKLsGERQJ0xRnKk_OHN--2BCFT1XeSAsg/9hxco0QyeQQ.jpg)
+
 Если всё настроено корректно, то при открытии в браузере адреса _localhost:9080 _будет открыто следующее окно:
 ![](https://sun1-84.userapi.com/kal9Sf8KqUMKpJKx1rjiEX8N3x8kE9VXrkk7yw/FepYDpEr9zQ.jpg)
 Поясним, когда необходим запуск build.xml. 
