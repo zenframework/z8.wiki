@@ -38,24 +38,4 @@
 Имя указываем,например: z8-template, а owner:z8(ваш раннее созданный пользователь).
 ![](https://sun1-30.userapi.com/NPE5aoFOIvyqwPn59dA0ptEg6lFLUVWY-Ix1GA/cxFlrFKiDrY.jpg)
 
-Работа в pgAdmin 4 на этом завершается. 
-
-![](https://sun1-22.userapi.com/wnUoM5ShU0ysXhHBmYW8bYSkudfqhiYS8ebejg/txTC0nj0tHI.jpg)
-Далее переходим в Eclipse и в проекте находим файл z8-template-> project.xml.Вносим в подчеркнутые поля следующие данные:
-1.	application.database.user- ранее созданного пользователя в БД
-2.	application.database.password- пароль у пользователя
-3.	application.database.connection- указываем наш выбранный порт для БД в формате: jdbc:postgresql://localhost:<ваш порт>/<БД>
- ![](https://sun1-22.userapi.com/wnUoM5ShU0ysXhHBmYW8bYSkudfqhiYS8ebejg/txTC0nj0tHI.jpg)
-После этого запустить build.xml, как указано на скриншоте:
-![](https://sun1-90.userapi.com/n7OsWbKLsGERQJ0xRnKk_OHN--2BCFT1XeSAsg/9hxco0QyeQQ.jpg)
-
-Если всё настроено корректно, то при открытии в браузере адреса _localhost:9080 _будет открыто следующее окно:
-![](https://sun1-84.userapi.com/kal9Sf8KqUMKpJKx1rjiEX8N3x8kE9VXrkk7yw/FepYDpEr9zQ.jpg)
-Поясним, когда необходим запуск build.xml. 
-Возможности Eclipse ограничены лишь превращением java-файлов в файлы байт-кода (то есть.class).
-Запуск build.xml копирует project.xml из корня проектов в папку target (target/web/WEB-INF). Папка WEB-INF используется как рабочая директория для web-сервера. 
-![](https://sun1-89.userapi.com/hA5_w4-h7iCE5jvaMoaX3hvyR01lM_YEjSAQig/gVXq4L5g0ug.jpg)
-Также он запускает сборку проекта с помощью JavaScript.
-Таким образом, запускать build.xml нужно лишь в тех случаях, когда были сделаны изменения в файлах JavaScript, шаблонах CSS или project.xml:
-![](https://sun1-24.userapi.com/nupo766HFAEsnst49a8iMGWCFTCCmi054y7nMg/RQNdWJjoPWY.jpg)
-
+Работа в pgAdmin 4 на этом завершается.
